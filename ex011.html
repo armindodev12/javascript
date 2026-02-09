@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js</title>
+</head>
+<body>
+    <h1>Verificando Nacionalidade</h1>
+    Nacionalidade:
+    <input type="text" name="txtn" id="txtn">
+    <input type="button" value="Verificar" onclick="Resultado()">
+    <div id="res"></div>
+    <script>
+        function Resultado() {
+        var msg = document.querySelector('#txtn')
+        var res = document.querySelector('#res')
+        if (msg.value == 'Mocambique') {
+            res.innerHTML='Você é nacional'
+        } else {
+            res.innerHTML='Você é estrangeiro'
+        }
+        }
+    </script>
+</body>
+</html>
